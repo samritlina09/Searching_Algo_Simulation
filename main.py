@@ -157,7 +157,6 @@ def generate_maze():
     """
     Generate a proper maze using recursive backtracking.
     This makes a corridor-style maze, not random noise.
-    The maze is guaranteed to be connected.
     """
     global grid
 

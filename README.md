@@ -1,4 +1,4 @@
-# Multi-Algorithm Maze Visualizer
+` # Multi-Algorithm Maze Visualizer
 
 > *An interactive tool to visualize and compare pathfinding algorithms in real-time.*
 
